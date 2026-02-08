@@ -3,7 +3,7 @@ const botStore = useBotStore();
 </script>
 
 <template>
-  <footer class="md:hidden">
+  <footer class="md:hidden pb-[env(safe-area-inset-bottom)] bg-surface-0 dark:bg-surface-900">
     <!-- Only visible on xs (phone) viewport! -->
     <hr class="my-0" />
     <div class="flex gap-2 justify-between px-2">
